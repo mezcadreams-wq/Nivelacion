@@ -1,0 +1,8 @@
+Password_correct = "admin123"
+
+Password = input("Ingrese Contraseña")
+
+if Password == Password_correct:
+    print("Contraseña correcta")
+else:
+    print("contraseña incorrecta")
